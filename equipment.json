@@ -14356,7 +14356,7 @@
     "Image": "Bogatyr Helmet.png",
     "Stats": {
       "Power": {
-        "Multiplier": 0.125
+        "Multiplier": 0.128
       },
       "Defense": {
         "Multiplier": 0.15
@@ -14395,7 +14395,7 @@
     "Image": "Bogatyr Cape.png",
     "Stats": {
       "Power": {
-        "Multiplier": 0.125
+        "Multiplier": 0.128
       },
       "Defense": {
         "Multiplier": 0.15
@@ -14473,7 +14473,7 @@
     "Image": "Bogatyr Faulds.png",
     "Stats": {
       "Power": {
-        "Multiplier": 0.125
+        "Multiplier": 0.128
       },
       "Defense": {
         "Multiplier": 0.15
@@ -14512,7 +14512,7 @@
     "Image": "Bogatyr Boots.png",
     "Stats": {
       "Power": {
-        "Multiplier": 0.125
+        "Multiplier": 0.128
       },
       "Defense": {
         "Multiplier": 0.15

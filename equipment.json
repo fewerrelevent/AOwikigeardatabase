@@ -8600,8 +8600,30 @@
   "Atlantean Tentacled Cloak": {
     "Name": "Atlantean Tentacled Cloak",
     "Link": "Atlantean Tentacled Cloak",
+    "Image": "Atlantean_Tentacled_Cloak.png",
     "MinLevel": 100,
-    "EquipType": "Chestpiece"
+    "MaxLevel": 250,
+    "EquipType": "Chestpiece",
+    "Stats": {
+      "Power": {
+        "Multiplier": 0.225
+      },
+      "Size": {
+        "Multiplier": 0.3
+      },
+      "Insanity": {
+        "Value": 1
+      }
+    },
+    "StatType": "Normal",
+    "Rarity": "Uncommon",
+    "BaseWorth": 75,
+    "ObtainedBy": {
+      "1": "Atlanteans"
+    },
+    "JewelSlots": 2,
+    "Description": "The Cloak of an Atlantean from the Dark Sea along with a tentacled arm, a result of severe magic-pollution mutation.",
+    "LastUpdate": "v1.21.25.5"
   },
   "Atlantean-Hide Legs": {
     "Name": "Atlantean-Hide Legs",
